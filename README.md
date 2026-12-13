@@ -10,6 +10,7 @@ Hands-on investigation experience at Amazon Development Centre, Python log autom
 - **Programming:** Python (Regex, Automation), Bash, PowerShell
 
 ## 🚀 Featured Projects
+- 📧 [Phishing Email Header Analysis](https://github.com/kapisah18/phishing-email-header-analysis)
 - 🔍 [Wi-Fi Security Audit Lab](https://github.com/kapisah18/wifi-security-audit-lab) — WPA2 4-way handshake capture (`airodump-ng`), Wireshark EAPOL analysis, and `aircrack-ng` resilience testing.
 - 📊 [Python Log Analyzer](https://github.com/kapisah18/python-log-analyzer) — Regex-based parser for Linux `/var/log/auth.log` to detect SSH brute-force attacks and export IoC alerts.
 - 🛡️ [Linux File Security & Malware Analysis Lab](https://github.com/kapisah18/linux-file-security-lab) — File integrity checks, permission auditing, and static malware triage using ClamAV.
